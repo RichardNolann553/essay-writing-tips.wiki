@@ -1,4 +1,4 @@
-![College student writes](https://goo.gl/images/76hdEs)
+
 An essay is one of the most common assignments we get at school, college and university. We've collected some excellent tips for you to make essay writing easy and productive.
 
 ### 1. Make a plan 
