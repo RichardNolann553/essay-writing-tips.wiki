@@ -1,7 +1,7 @@
-
 An essay is one of the most common assignments we get at school, college and university. We've collected some excellent tips for you to make essay writing easy and productive.
 
 ### 1. Make a plan 
+![Student writes](https://goo.gl/images/76hdEs)
 Although planning is one of the most trending topics today, many students consider it as a fancy hobby rather than a real study tool. You won't see the difference until you try. Planning sets deadlines and makes it easier to concentrate on a particular stage. If you’ve already looked through this article, you know that there are a lot of steps. So don't underestimate spending an extra hour writing down all you are to do with approximate time indications.
 
 ### 2. Don't Wait for Inspiration 
